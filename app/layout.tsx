@@ -43,7 +43,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         <body className="min-h-full flex flex-col">
           <TooltipProvider>
-            {" "}
             <AppShell>{children}</AppShell>
           </TooltipProvider>
           <Toaster richColors />

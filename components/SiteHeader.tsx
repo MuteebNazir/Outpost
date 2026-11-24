@@ -76,7 +76,7 @@ const SiteHeader = () => {
           />
           {isLandingPage && (
             <Button variant="ghost" size="sm">
-              Dashboard
+              <Link href="/dashboard">Dashboard</Link>
             </Button>
           )}
 
