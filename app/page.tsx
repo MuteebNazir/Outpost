@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MapAnnotations } from "./_components/MapAnnotations";
 import { PricingPlans } from "@/components/PricingPlans";
-// import { AUDIENCES, STEPS, SURFACES } from "./_data/landing";
+import { AUDIENCES, STEPS, SURFACES } from "./_data/landing";
 
 export default function Home() {
   return (
@@ -65,9 +65,9 @@ export default function Home() {
             Built for teams who sketch first and write specs second
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm text-muted-foreground/70">
-            {/* {AUDIENCES.map((audience) => (
+            {AUDIENCES.map((audience) => (
               <span key={audience}>{audience}</span>
-            ))} */}
+            ))}
           </div>
         </div>
       </section>
@@ -92,7 +92,7 @@ export default function Home() {
             </p>
           </div>
 
-          {/* <div className="mt-16 flex flex-col gap-20">
+          <div className="mt-16 flex flex-col gap-20">
             {SURFACES.map(({ icon: Icon, visual: Visual, ...surface }, i) => (
               <SurfaceRow
                 key={surface.title}
@@ -102,7 +102,7 @@ export default function Home() {
                 {...surface}
               />
             ))}
-          </div> */}
+          </div>
         </div>
       </section>
 
@@ -111,7 +111,7 @@ export default function Home() {
         id="how-it-works"
         className="border-t border-white/10 px-6 py-24 md:px-10"
       >
-        {/* <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-5xl">
           <SectionLabel>02 · The route</SectionLabel>
           <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
             Watch it think, not just the result
@@ -127,7 +127,7 @@ export default function Home() {
               </Step>
             ))}
           </div>
-        </div> */}
+        </div>
       </section>
 
       {/* Pricing: the same plans, prices and checkout as the pricing page, straight from Clerk */}
@@ -170,56 +170,56 @@ export default function Home() {
       </section>
 
       <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-muted-foreground md:px-10">
-        Made with ❤️ by RoadsideCoder
+        Made with ❤️ by Muteeb Nazir Chowdhary.
       </footer>
     </div>
   );
 }
 
-// function SurfaceRow({
-//   icon,
-//   title,
-//   description,
-//   bullets,
-//   reverse,
-//   visual,
-// }: {
-//   icon: React.ReactNode;
-//   title: string;
-//   description: string;
-//   bullets: string[];
-//   reverse?: boolean;
-//   visual: React.ReactNode;
-// }) {
-//   return (
-//     <div
-//       className={`flex flex-col gap-10 md:flex-row md:items-center ${
-//         reverse ? "md:flex-row-reverse" : ""
-//       }`}
-//     >
-//       <div className="flex-1">
-//         <div className="flex size-10 items-center justify-center rounded-lg bg-primary/15 text-primary">
-//           {icon}
-//         </div>
-//         <h3 className="mt-4 text-xl font-medium">{title}</h3>
-//         <p className="mt-2 text-muted-foreground">{description}</p>
-//         <ul className="mt-5 space-y-2.5">
-//           {bullets.map((bullet) => (
-//             <li
-//               key={bullet}
-//               className="flex items-start gap-2.5 text-sm text-muted-foreground"
-//             >
-//               <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary" />
-//               {bullet}
-//             </li>
-//           ))}
-//         </ul>
-//       </div>
-//       {/* Static mock UI for each surface */}
-//       <div className="flex-1">{visual}</div>
-//     </div>
-//   );
-// }
+function SurfaceRow({
+  icon,
+  title,
+  description,
+  bullets,
+  reverse,
+  visual,
+}: {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+  bullets: string[];
+  reverse?: boolean;
+  visual: React.ReactNode;
+}) {
+  return (
+    <div
+      className={`flex flex-col gap-10 md:flex-row md:items-center ${
+        reverse ? "md:flex-row-reverse" : ""
+      }`}
+    >
+      <div className="flex-1">
+        <div className="flex size-10 items-center justify-center rounded-lg bg-primary/15 text-primary">
+          {icon}
+        </div>
+        <h3 className="mt-4 text-xl font-medium">{title}</h3>
+        <p className="mt-2 text-muted-foreground">{description}</p>
+        <ul className="mt-5 space-y-2.5">
+          {bullets.map((bullet) => (
+            <li
+              key={bullet}
+              className="flex items-start gap-2.5 text-sm text-muted-foreground"
+            >
+              <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary" />
+              {bullet}
+            </li>
+          ))}
+        </ul>
+      </div>
+      {/* Static mock UI for each surface */}
+      <div className="flex-1">{visual}</div>
+    </div>
+  );
+}
 
 // Map-legend style eyebrow above a heading, matching the corner annotations.
 function SectionLabel({ children }: { children: React.ReactNode }) {
@@ -231,26 +231,26 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   );
 }
 
-// function Step({
-//   number,
-//   title,
-//   children,
-// }: {
-//   number: string;
-//   title: string;
-//   children: React.ReactNode;
-// }) {
-//   return (
-//     <div>
-//       {/* Waypoint on a dashed trail, so the steps read as one route */}
-//       <div className="flex items-center gap-3">
-//         <span className="flex size-6 shrink-0 items-center justify-center rounded-full border border-primary/60 font-mono text-[10px] text-primary">
-//           {number}
-//         </span>
-//         <span className="h-px flex-1 border-t border-dashed border-white/15" />
-//       </div>
-//       <h3 className="mt-4 font-medium">{title}</h3>
-//       <p className="mt-2 text-sm text-muted-foreground">{children}</p>
-//     </div>
-//   );
-// }
+function Step({
+  number,
+  title,
+  children,
+}: {
+  number: string;
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div>
+      {/* Waypoint on a dashed trail, so the steps read as one route */}
+      <div className="flex items-center gap-3">
+        <span className="flex size-6 shrink-0 items-center justify-center rounded-full border border-primary/60 font-mono text-[10px] text-primary">
+          {number}
+        </span>
+        <span className="h-px flex-1 border-t border-dashed border-white/15" />
+      </div>
+      <h3 className="mt-4 font-medium">{title}</h3>
+      <p className="mt-2 text-sm text-muted-foreground">{children}</p>
+    </div>
+  );
+}
