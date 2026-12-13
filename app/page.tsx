@@ -27,7 +27,7 @@ export default function Home() {
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg" className="gap-2 text-base">
-              <Link href="/sign-up">
+              <Link href="/dashboard">
                 Start building free <ArrowRight className="size-4" />
               </Link>
             </Button>
@@ -162,7 +162,7 @@ export default function Home() {
             Give your workspace a collaborator
           </h2>
           <Button asChild size="lg" className="gap-2 text-base">
-            <Link href="/sign-up">
+            <Link href="/dashboard">
               Get started free <ArrowRight className="size-4" />
             </Link>
           </Button>

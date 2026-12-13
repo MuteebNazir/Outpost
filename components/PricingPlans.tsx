@@ -226,7 +226,7 @@ function PlanAction({
         variant={isFeatured ? "default" : "outline"}
         className="w-full"
       >
-        <Link href="/sign-up">
+        <Link href="/dashboard">
           {isPaid ? `Get ${plan.name}` : "Get started"}
         </Link>
       </Button>
